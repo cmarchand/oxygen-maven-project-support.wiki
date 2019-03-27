@@ -21,3 +21,5 @@ In an file edited, when cursor is in an *empty href attribute*, a right-click at
 This menu opens a dialog box where all project dependencies are listed, and you can select any resource from any dependency. Double-clicking a resource will insert resource URI in editor, in href attribute.
 If you have too much dependencies, you can filter on groupId / artifactId ; this will hide all dependencies where groupId / artifactId does not match filter.
 [[https://github.com/cmarchand/oxygen-maven-project-support/blob/master/src/site/images/dlgAdd.png|alt=Adding resource]]
+
+Unfortunately, this protocol is not supported outside Oxygen, and external tools, like XSpec, won't be able to process such URIs. In this case, [generating a catalog](https://github.com/cmarchand/maven-catalogBuilder-plugin/wiki), and [specifying catalog in tool](https://github.com/cmarchand/oxygen-xspec-patch) is the solution.
