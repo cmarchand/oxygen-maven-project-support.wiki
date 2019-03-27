@@ -6,14 +6,14 @@ This plugin now adds a protocol handler, to support - without any catalog - this
 
     <xsl:import href="dependency:/eu.els.sie.lib.xsl.common+xslLib/xslLib/els-common_files.xsl"/>
 
-This URI point a resource in dependency (`groupId=eu.els.sie.lib.xsl.common`, `artifactId=xslLib`) with path `/xslLig/els-common_files.xsl`.
+This URI points a resource in dependency (`groupId=eu.els.sie.lib.xsl.common`, `artifactId=xslLib`) with path `/xslLig/els-common_files.xsl`.
 
 This allows Oxygen to directly opens the referenced file, if available, as if it were in classpath. To do this, you need to have a Maven installed, and to configure in Oxygen the installation location, as an URL :
 [[https://github.com/cmarchand/oxygen-maven-project-support/blob/master/src/site/images/maven-install.png|alt=Maven configuration]]
 
 Be careful, maven installation directory *must* be a URL. A file path, especially under Windows, will not work.
 
-Once this configuration done, when refreshing the view, the plugin builds the project (`mvn compile`), and retrieves all dependencies. There are stored for protocol handler, and to help to insert a resource form a dependency.
+Once this configuration done, when refreshing the view, the plugin builds the project (`mvn compile`), and retrieves all dependencies. There are stored for protocol handler, and to help to insert a resource form a dependency. Maven compile phase *must* succeed to be able to access to dependencies resources.
 
 In an file edited, when cursor is in an *empty href attribute*, a right-click at this location opens a contextual menu, with a top-mot entry call "Dependency resource..." :
 [[https://github.com/cmarchand/oxygen-maven-project-support/blob/master/src/site/images/context-mnu.png|alt=Context menu]]
