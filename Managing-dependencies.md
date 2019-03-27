@@ -16,7 +16,7 @@ Be careful, maven installation directory *must* be a URL. A file path, especiall
 Once this configuration done, when refreshing the view, the plugin builds the project (`mvn compile`), and retrieves all dependencies. There are stored for protocol handler, and to help to insert a resource form a dependency.
 
 In an file edited, when cursor is in an empty href attribute, a right-click at this location opens a contextual menu, with a top-mot entry call "Dependency resource..." :
-[[https://github.com/cmarchand/oxygen-maven-project-support/blob/master/src/site/images/context-menu.png|alt=Context menu]]
+[[https://github.com/cmarchand/oxygen-maven-project-support/blob/master/src/site/images/context-mnu.png|alt=Context menu]]
 
 This menu opens a dialog box where all project dependencies are listed, and you can select any resource from any dependency. Double-clicking a resource will insert resource URI in editor, in href attribute.
 If you have too much dependencies, you can filter on groupId / artifactId ; this will hide all dependencies where groupId / artifactId does not match filter.
