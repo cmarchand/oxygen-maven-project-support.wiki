@@ -1,6 +1,6 @@
 A maven project usually declares dependencies. In a XML project, dependencies are declared to re-use xml resources declared in other projects.
 
-At XMLPrague 2018, Christophe Marchand & Mathieu Ricaud [introduced a protocol](http://archive.xmlprague.cz/2018/files/xmlprague-2018-proceedings.pdf#page=61) defined to reference resources via an URI, and a catalog generator to implement this protocol. Such catalog could be declared in Oxygen, to let Oxygen use those URIs.
+At XMLPrague 2018, Christophe Marchand & Matthieu Ricaud [introduced a protocol](http://archive.xmlprague.cz/2018/files/xmlprague-2018-proceedings.pdf#page=61) defined to reference resources via an URI, and a catalog generator to implement this protocol. Such catalog could be declared in Oxygen, to let Oxygen use those URIs.
 
 This plugin now adds a protocol handler, to support - without any catalog - this protocol :
 
